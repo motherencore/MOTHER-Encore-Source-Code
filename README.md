@@ -22,6 +22,6 @@ Encore's code is open source with the intent of helping other human beings learn
 We value human creativity, and encourage you to develop the actual skills necessary to create what you need with your own hands, just as we did. 
 It may be hard, and it may not be perfect, but it's absolutely worth it!
 
-While we cannot enforce anyone to follow this due to the nature of the MIT license that Encore uses, we will not endorse any forks of the game that uses generative AI. 
+While we cannot enforce anyone to follow this due to the nature of the MIT license that Encore uses, we will not endorse any forks of the game that have been made with the assistance of generative AI. 
 
-If we notice that most people only care about making forks of the game that use generative AI, we will cease to share our game's code publicly. 
+If we notice that most people only care about making forks of this project that use generative AI, we will cease to share our game's code publicly. 
